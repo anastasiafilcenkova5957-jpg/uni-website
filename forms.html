@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Экскурсии в Туле — Формы</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+    <nav class="nav">
+        <a href="index.html" target="_self">Главная</a>
+        <a href="gallery.html" target="_self">Галерея</a>
+        <a href="table.html" target="_self">Таблица</a>
+        <a href="forms.html" target="_self">Формы</a>
+        <a href="dom_read.html" target="_self">DOM_JS</a>
+        <a href="algorithm.html" target="_self">Алгоритм</a>
+        <a href="index.html#sec1" target="_self">К разд.1</a>
+        <span class="spacer"></span>
+        <a href="https://t.me/anastasiiiyushka" target="_blank">Связаться с нами</a>
+    </nav>
+</header>
+
+<main class="container">
+    <h2>Формы</h2>
+
+    <section class="section">
+        <h3>Личные контактные данные</h3>
+        <p class="note small">Отправка откроется в новой вкладке.</p>
+        <form action="https://www.bing.com/search?" id="contact" name="contact" target="_blank" method="get">
+            <p><input type="hidden" name="q" value="contact"></p>
+            <p>Фамилия: <input type="text" name="last_name" value="Иванов"></p>
+            <p>Имя: <input type="text" name="first_name" value="Иван"></p>
+            <p>Мобильный: <input type="text" name="mobile" value="+7 (900) 000-00-00"></p>
+            <p>Почта: <input type="text" name="email" value="user@example.com"></p>
+            <p>Пароль: <input type="password" name="password" value="123456"></p>
+            <p>
+                <input type="reset" value="Сбросить">
+                <input type="submit" value="Отправить">
+            </p>
+        </form>
+    </section>
+
+    <section class="section">
+        <h3>Заявка на экскурсию по Туле</h3>
+        <p class="note small">Отправка откроется в новой вкладке.</p>
+        <form action="https://www.bing.com/search?" id="tour" name="tour" target="_blank" method="get">
+            <p><input type="hidden" name="q" value="tula tour booking"></p>
+            <p>Экскурсия: <input type="text" name="tour_name" value="Тульский кремль"></p>
+            <p>Количество человек: <input type="number" name="participants" value="2"></p>
+            <p>Формат:
+                <label><input type="radio" name="format" value="group" checked> Групповая</label>
+                <label><input type="radio" name="format" value="private"> Индивидуальная</label>
+            </p>
+            <p>Опции:
+                <label><input type="checkbox" name="tula_pryanik_tasting" value="yes" checked> Дегустация
+                    пряников</label>
+                <label><input type="checkbox" name="transfer" value="yes"> Трансфер</label>
+            </p>
+            <p>Дата экскурсии: <input type="date" name="tour_date" value="2025-10-11"></p>
+            <p>Пароль для подтверждения: <input type="password" name="booking_password" value="qwerty"></p>
+            <p><input type="hidden" name="function" value="page"><input type="hidden" name="page_id" value="tula01"></p>
+            <p>
+                <input type="reset" value="Сбросить">
+                <input type="submit" value="Отправить">
+            </p>
+        </form>
+    </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+

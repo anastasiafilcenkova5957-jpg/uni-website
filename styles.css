@@ -1,0 +1,209 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+}
+
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 16px;
+}
+
+header {
+    background: #f2f2f2;
+    border-bottom: 1px solid #ddd;
+}
+
+.nav {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 10px 16px;
+}
+
+.nav a {
+    color: #333;
+    text-decoration: none;
+    padding: 6px 8px;
+    border-radius: 4px;
+}
+
+.nav a.current {
+    background: #333;
+    color: #fff;
+}
+
+.nav .spacer {
+    flex: 1 1 auto;
+}
+
+.page-anchors {
+    display: flex;
+    gap: 12px;
+    justify-content: flex-end;
+    margin: 8px 0 16px 0;
+}
+
+figure {
+    margin: 0 0 12px 0;
+}
+
+figcaption {
+    font-size: 12px;
+    color: #666;
+}
+
+.table-wrap {
+    overflow-x: auto;
+    margin: 16px 0;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+td, th {
+    border: 1px solid #ccc;
+    padding: 8px;
+}
+
+.bg-table {
+    background-image: url('naberezhnaya.jpg');
+    color: #e9dede;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    background-size: cover;
+    background-position: center;
+}
+
+.bg-table a {
+    color: #e9dede;
+}
+
+.centered-full {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.muted {
+    color: #777;
+    font-size: 12px;
+}
+
+.note {
+    background: #fff7d6;
+    border: 1px solid #f0e1a0;
+    padding: 8px 10px;
+    border-radius: 4px;
+}
+
+.thumb {
+    border: 1px solid #ccc;
+}
+
+.section {
+    margin-bottom: 24px;
+}
+
+.right {
+    text-align: right;
+}
+
+.small {
+    font-size: 12px;
+}
+
+form p {
+    margin: 8px 0;
+}
+
+button, input[type="submit"], input[type="reset"] {
+    cursor: pointer;
+}
+
+.passport {
+    position: relative;
+    width: 720px;
+    max-width: 100%;
+    border: 1px solid #ddd;
+}
+
+.passport-bg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.passport .p-field {
+    position: absolute;
+    font-family: "Times New Roman", Times, serif;
+    color: #000;
+}
+
+.p-issued-by {
+    left: 350px;
+    top: 105px;
+}
+
+.p-issue-date {
+    left: 180px;
+    top: 222px;
+    font-size: 16px;
+}
+
+.p-dept-code {
+    left: 450px;
+    top: 222px;
+    font-size: 16px;
+}
+
+.p-last-name {
+    left: 350px;
+    top: 565px;
+}
+
+.p-first-name {
+    left: 350px;
+    top: 635px;
+    font-size: 16px;
+}
+
+.p-middle-name {
+    left: 350px;
+    top: 680px;
+    font-size: 16px;
+}
+
+.p-gender {
+    left: 300px;
+    top: 720px;
+    font-size: 14px;
+}
+
+.p-birth-date {
+    left: 470px;
+    top: 715px;
+    font-size: 14px;
+}
+
+.p-birth-place {
+    left: 350px;
+    top: 755px;
+    font-size: 14px;
+}
+
+.p-photo {
+    position: absolute;
+    left: 50px;
+    top: 620px;
+    width: 170px;
+    height: 220px;
+    object-fit: cover;
+    object-position: center;
+    border: 2px solid #fff;
+    box-shadow: 0 0 0 1px #c8c8c8 inset;
+}

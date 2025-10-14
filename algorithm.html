@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Экскурсии в Туле — Алгоритм</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+    <nav class="nav">
+        <a href="index.html" target="_self">Главная</a>
+        <a href="gallery.html" target="_self">Галерея</a>
+        <a href="table.html" target="_self">Таблица</a>
+        <a href="forms.html" target="_self">Формы</a>
+        <a href="dom_read.html" target="_self">DOM_JS</a>
+        <a href="algorithm.html" target="_self">Алгоритм</a>
+        <a href="index.html#sec1" target="_self">К разд.1</a>
+        <span class="spacer"></span>
+        <a href="https://t.me/anastasiiiyushka" target="_blank">Связаться с нами</a>
+    </nav>
+</header>
+
+<main class="container">
+    <h2>А ещё мы знаем математику!</h2>
+    <p>Z = 1 / (X * Y)</p>
+
+    <form id="algo" onsubmit="return computeZ(this)">
+        <p>X: <input type="text" name="x" value="2"></p>
+        <p>Y: <input type="text" name="y" value="3"></p>
+        <p>
+            <input type="submit" value="Вычислить">
+            <input type="reset" value="Сброс">
+            <input type="button" value="Отправить на сервер" onclick="prepareAlgoSend()">
+        </p>
+    </form>
+    <p id="z-output" class="note">Введите X и Y, затем нажмите "Вычислить"</p>
+    <p class="note">Отправка откроется в новой вкладке.</p>
+
+    <form action="https://www.bing.com/search?" id="algo-send" name="algo-send" target="_blank" method="get"
+          style="display:none">
+        <p><input type="hidden" name="q" value="algorithm"></p>
+        <p><input type="hidden" name="x" value=""></p>
+        <p><input type="hidden" name="y" value=""></p>
+        <p><input type="hidden" name="z" value=""></p>
+    </form>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+

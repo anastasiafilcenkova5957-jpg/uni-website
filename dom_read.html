@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Экскурсии в Туле — DOM_JS</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+    <nav class="nav">
+        <a href="index.html" target="_self">Главная</a>
+        <a href="gallery.html" target="_self">Галерея</a>
+        <a href="table.html" target="_self">Таблица</a>
+        <a href="forms.html" target="_self">Формы</a>
+        <a href="dom_read.html" target="_self">DOM_JS</a>
+        <a href="algorithm.html" target="_self">Алгоритм</a>
+        <a href="index.html#sec1" target="_self">К разд.1</a>
+        <span class="spacer"></span>
+        <a href="https://t.me/anastasiiiyushka" target="_blank">Связаться с нами</a>
+    </nav>
+</header>
+
+<main class="container">
+    <h2>DOM_JS. Считываем информацию из DOM</h2>
+    <p class="small muted">Примеры селекторов:<br>
+        document.querySelector('#last-name').textContent<br>
+        document.querySelector('#first-name').textContent<br>
+        document.querySelector('.p-middle-name').textContent<br>
+        document.querySelector('.p-gender').textContent<br>
+        document.querySelector('.p-birth-place').textContent<br>
+        document.querySelector('.p-issued-by').textContent<br>
+        document.querySelector('.p-dept-code').textContent<br>
+        document.querySelector('.p-issue-date').textContent
+    </p>
+
+    <p class="note small">Данные вымышлены.</p>
+
+    <section class="section">
+        <h3>Паспорт компании</h3>
+        <p>
+            <button id="latinize" type="button">Латиница</button>
+        </p>
+        <div id="passport-template" class="passport">
+            <img class="passport-bg" src="passport.jpg" alt="Шаблон паспорта">
+            <div class="p-field p-issue-date">01.09.2018</div>
+            <div class="p-field p-dept-code">770-001</div>
+            <div id="last-name" class="p-field p-last-name">Фильченкова</div>
+            <div id="first-name" class="p-field p-first-name">Анастасия</div>
+            <div class="p-field p-middle-name">Ивановна</div>
+            <div class="p-field p-gender">жен.</div>
+            <div id="birth-year" class="p-field p-birth-date">01.01.2006</div>
+            <div class="p-field p-birth-place">г. Тула</div>
+            <div class="p-field p-issued-by">УФМС РОССИИ</div>
+            <img class="p-photo" src="kremlin_square.jpg" alt="Фото">
+        </div>
+        <p class="small muted">Паспорт</p>
+    </section>
+
+    <section class="section">
+        <h3>Считываем значения из DOM</h3>
+        <figure>
+            <img src="dom.png" alt="Результат работы" width="400">
+            <figcaption class="small">Результат работы</figcaption>
+        </figure>
+    </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
